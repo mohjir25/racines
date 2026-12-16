@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Racines · Mohamed Jirari</title>
+<meta name="description" content="Racines : étude de concept de Mohamed Jirari. Des capteurs plantés dans le sol d'une serre mesurent ce que vivent les racines, et l'arrosage se déclenche au bon moment, sans gaspiller.">
+<meta name="theme-color" content="#0d1726">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accueil.css">
+<link rel="stylesheet" href="assets/projet.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "nuit";</script>
+</head>
+<body class="page-accueil page-projet" style="--c: var(--vert)" data-rideau="Racines">
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="entete entete--flottante">
+  <a class="signature" href="https://github.com/mohjir25">Mohamed Jirari</a>
+  <nav class="menu menu-lignes" aria-label="Études de concept">
+    <a href="https://mohjir25.github.io/quai/" style="--l: var(--bleu)"><i class="ligne-num" aria-hidden="true">1</i>Quai</a>
+    <a href="https://mohjir25.github.io/sentinelle/" style="--l: var(--rouge)"><i class="ligne-num" aria-hidden="true">2</i>Sentinelle</a>
+    <a href="./" style="--l: var(--vert)" aria-current="page"><i class="ligne-num" aria-hidden="true">3</i>Racines</a>
+    <a href="https://mohjir25.github.io/scelle/" style="--l: var(--ambre)"><i class="ligne-num" aria-hidden="true">4</i>Scellé</a>
+    <a class="menu-contact" href="https://github.com/mohjir25/racines">Code source</a>
+  </nav>
+  <div class="outils">
+    <button class="outil outil--palette" type="button" data-palette aria-label="Ouvrir la palette de commandes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><kbd>Ctrl K</kbd></button>
+    <button class="outil" type="button" data-bascule-theme aria-pressed="false" aria-label="Passer en thème jour">
+      <svg class="icone-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="icone-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="p-heros" aria-labelledby="titre">
+    <div class="p-centre">
+      <div class="p-heros-grille">
+        <div>
+          <p class="p-ligne"><i class="ligne-num">3</i>Étude de concept : objets connectés</p>
+          <h1 id="titre" data-lettres>Racines</h1>
+          <p class="p-chapeau">Des capteurs plantés dans le sol d'une serre mesurent ce que vivent les racines, et l'arrosage se déclenche au bon moment, sans gaspiller.</p>
+          <dl class="p-fiche">
+            <div><dt>Domaine</dt><dd>Agriculture, objets connectés</dd></div>
+            <div><dt>Mon rôle</dt><dd>Électronique, liaison radio et application</dd></div>
+            <div><dt>Compétences clés</dt><dd>LoRa, basse consommation, ESP32</dd></div>
+            <div><dt>Statut</dt><dd>Étude de concept</dd></div>
+          </dl>
+        </div>
+        <figure class="p-scene" data-spot>
+          <span class="projet-visuel projet-visuel--racines" aria-hidden="true">
+          <svg viewBox="0 0 400 250">
+            <defs>
+              <linearGradient id="r-serre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ed36a" stop-opacity=".12"/><stop offset="1" stop-color="#7ed36a" stop-opacity="0"/></linearGradient>
+            </defs>
+            <path d="M60 208 V120 Q200 22 340 120 V208 Z" fill="url(#r-serre)" stroke="#2c4a3a" stroke-width="2"/>
+            <g stroke="#2c4a3a" stroke-width="1.5"><line x1="130" y1="208" x2="130" y2="74"/><line x1="200" y1="208" x2="200" y2="58"/><line x1="270" y1="208" x2="270" y2="74"/></g>
+            <rect x="40" y="206" width="320" height="22" rx="6" fill="#2b2419"/>
+            <g fill="#7ed36a">
+              <g transform="translate(95 206)"><path d="M0 0 C-4 -20 -18 -26 -24 -24 C-20 -12 -10 -6 0 0Z"/><path d="M0 0 C4 -24 18 -32 26 -30 C20 -14 10 -6 0 0Z"/><path d="M0 0 V-34" stroke="#7ed36a" stroke-width="2.5"/></g>
+              <g transform="translate(165 206)"><path d="M0 0 C-6 -26 -22 -32 -30 -28 C-24 -14 -12 -6 0 0Z"/><path d="M0 0 C6 -28 22 -38 30 -34 C24 -16 12 -6 0 0Z"/><path d="M0 0 V-44" stroke="#7ed36a" stroke-width="2.5"/></g>
+              <g transform="translate(235 206)"><path d="M0 0 C-4 -18 -16 -22 -22 -20 C-18 -10 -8 -4 0 0Z"/><path d="M0 0 C4 -22 16 -28 24 -26 C18 -12 8 -4 0 0Z"/><path d="M0 0 V-30" stroke="#7ed36a" stroke-width="2.5"/></g>
+              <g transform="translate(305 206)"><path d="M0 0 C-6 -24 -20 -30 -28 -26 C-22 -12 -10 -6 0 0Z"/><path d="M0 0 C6 -26 20 -34 28 -30 C22 -14 10 -6 0 0Z"/><path d="M0 0 V-40" stroke="#7ed36a" stroke-width="2.5"/></g>
+            </g>
+            <g>
+              <rect x="126" y="188" width="8" height="26" rx="2" fill="#c3d0dc"/><circle cx="130" cy="186" r="5" fill="#5fd4c3"/>
+              <rect x="266" y="188" width="8" height="26" rx="2" fill="#c3d0dc"/><circle cx="270" cy="186" r="5" fill="#5fd4c3"/>
+              <path class="anim-radio" d="M140 176 a14 14 0 0 1 0 -20" fill="none" stroke="#5fd4c3" stroke-width="2.5" stroke-linecap="round"/>
+              <path class="anim-radio" style="animation-delay:.3s" d="M146 182 a24 24 0 0 1 0 -32" fill="none" stroke="#5fd4c3" stroke-width="2.5" stroke-linecap="round"/>
+              <path class="anim-radio" d="M280 176 a14 14 0 0 1 0 -20" fill="none" stroke="#5fd4c3" stroke-width="2.5" stroke-linecap="round"/>
+              <path class="anim-radio" style="animation-delay:.3s" d="M286 182 a24 24 0 0 1 0 -32" fill="none" stroke="#5fd4c3" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <g class="anim-gouttes" fill="#6aa6ff">
+              <path d="M200 112 q-5 8 0 11 q5 -3 0 -11Z"/><path d="M188 132 q-5 8 0 11 q5 -3 0 -11Z" style="animation-delay:.5s"/><path d="M212 140 q-5 8 0 11 q5 -3 0 -11Z" style="animation-delay:1s"/>
+            </g>
+            <g transform="translate(26 26)">
+              <circle cx="34" cy="34" r="28" fill="#0a1220" stroke="#22314a" stroke-width="7"/>
+              <circle cx="34" cy="34" r="28" fill="none" stroke="#7ed36a" stroke-width="7" stroke-linecap="round" stroke-dasharray="113 176" transform="rotate(-90 34 34)" class="anim-jauge"/>
+              <text x="34" y="39" text-anchor="middle" fill="#e9eef2" font-size="15" font-weight="700" font-family="Bahnschrift, sans-serif">64%</text>
+            </g>
+            <text x="100" y="54" fill="#8fa3b5" font-size="11" font-family="Segoe UI, sans-serif">humidité du sol</text>
+            <text x="370" y="44" fill="#f0b23a" font-size="18" font-weight="700" font-family="Bahnschrift, sans-serif" text-anchor="end">22,4 °C</text>
+          </svg>
+        </span>
+          <figcaption>Les capteurs veillent, la serre s'arrose</figcaption>
+        </figure>
+      </div>
+      <nav aria-label="Les quatre études">
+        <ol class="p-plan">
+          <li><a href="https://mohjir25.github.io/quai/" style="--l: var(--bleu)">Quai</a></li>
+          <li><a href="https://mohjir25.github.io/sentinelle/" style="--l: var(--rouge)">Sentinelle</a></li>
+          <li><a href="./" style="--l: var(--vert)" aria-current="page">Racines</a></li>
+          <li><a href="https://mohjir25.github.io/scelle/" style="--l: var(--ambre)">Scellé</a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section aria-labelledby="probleme">
+    <div class="p-centre p-deux">
+      <div>
+        <h2 id="probleme">Le problème</h2>
+        <p>Dans une serre, on arrose souvent à heure fixe ou « au toucher ». Trop d'eau gaspille, pas assez abîme la récolte : sans mesure, on décide à l'aveugle.</p>
+        <ul class="mt-douleurs">
+          <li style="--l: var(--rouge)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><b>La surface ment</b><span>Le sol peut être humide dessus et sec à 15 cm, là où sont les racines.</span></li>
+          <li style="--l: var(--ambre)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12v9M8.5 8.5a5 5 0 0 1 7 0M5.6 5.6a9 9 0 0 1 12.8 0"/><circle cx="12" cy="12" r="1.5"/></svg><b>Ni prise ni Wi-Fi</b><span>Une serre n'a pas toujours d'électricité ni de réseau partout.</span></li>
+          <li style="--l: var(--bleu)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg><b>Trop de chiffres</b><span>Le serriste veut une tendance, pas un tableau de mesures.</span></li>
+        </ul>
+      </div>
+      <figure class="p-illus"><svg viewBox="0 0 520 300" role="img" aria-label="Coupe du sol : humide en surface, sec au niveau des racines">
+    <rect width="520" height="300" rx="16" fill="#12201a"/>
+    <rect x="0" y="110" width="520" height="40" fill="#4a3826"/><rect x="0" y="150" width="520" height="150" fill="#6b5236"/>
+    <rect x="0" y="110" width="520" height="40" fill="#3d6fa8" opacity=".35"/>
+    <text x="500" y="136" fill="#b9d6f5" font-size="13" text-anchor="end">En surface : humide</text>
+    <text x="500" y="256" fill="#f0c27a" font-size="13" text-anchor="end">Aux racines : sec</text>
+    <g transform="translate(110 110)"><path d="M0 0 V-46" stroke="#7ed36a" stroke-width="4"/><path d="M0 -30 C-20 -34 -30 -26 -34 -14 C-18 -14 -8 -20 0 -30Z M0 -40 C18 -46 30 -38 32 -26 C18 -26 6 -30 0 -40Z" fill="#a3b86c"/><path d="M0 0 C-6 30 -20 50 -26 80 M0 0 C4 40 14 60 10 100 M0 20 C12 40 26 50 34 70" fill="none" stroke="#d9c39a" stroke-width="2.5"/></g><g transform="translate(250 110)"><path d="M0 0 V-46" stroke="#7ed36a" stroke-width="4"/><path d="M0 -30 C-20 -34 -30 -26 -34 -14 C-18 -14 -8 -20 0 -30Z M0 -40 C18 -46 30 -38 32 -26 C18 -26 6 -30 0 -40Z" fill="#a3b86c"/><path d="M0 0 C-6 30 -20 50 -26 80 M0 0 C4 40 14 60 10 100 M0 20 C12 40 26 50 34 70" fill="none" stroke="#d9c39a" stroke-width="2.5"/></g><g transform="translate(390 110)"><path d="M0 0 V-46" stroke="#7ed36a" stroke-width="4"/><path d="M0 -30 C-20 -34 -30 -26 -34 -14 C-18 -14 -8 -20 0 -30Z M0 -40 C18 -46 30 -38 32 -26 C18 -26 6 -30 0 -40Z" fill="#a3b86c"/><path d="M0 0 C-6 30 -20 50 -26 80 M0 0 C4 40 14 60 10 100 M0 20 C12 40 26 50 34 70" fill="none" stroke="#d9c39a" stroke-width="2.5"/></g>
+    <g transform="translate(40 30)"><path d="M0 20 h40 l14 -14 M40 20 v26 h-40z" fill="#6aa6ff"/><path d="M60 0 q10 16 0 30" fill="none" stroke="#6aa6ff" stroke-width="3"/></g>
+    <g fill="#6aa6ff" class="anim-gouttes"><path d="M110 60 q-4 7 0 9 q4 -2 0 -9Z"/><path d="M118 74 q-4 7 0 9 q4 -2 0 -9Z" style="animation-delay:.4s"/></g>
+    <g transform="translate(320 150)"><rect x="-4" y="-60" width="8" height="120" rx="3" fill="#c3d0dc"/><circle cx="0" cy="-64" r="7" fill="#5fd4c3"/><circle cx="0" cy="40" r="10" fill="none" stroke="#f0b23a" stroke-width="3" class="anim-onde-rouge"/></g>
+    <text x="340" y="92" fill="#5fd4c3" font-size="12">capteur : mesure à 15 cm</text>
+  </svg><figcaption>Ce qu'on voit et ce que vivent les racines ne sont pas la même chose.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="p-idee" aria-label="L'idée en une phrase">
+    <small>L'idée en une phrase</small>
+    <p>Mesurer l'humidité là où sont les racines, l'envoyer par radio longue portée, et n'arroser que lorsque le sol en a vraiment besoin.</p>
+  </section>
+
+  <section class="p-essai" id="essai" aria-labelledby="essai-titre">
+    <div class="p-centre">
+      <h2 id="essai-titre">Essayez</h2>
+      <p class="p-intro">Une journée de serre en accéléré : la sonde mesure toutes les 30 minutes, et le goutte-à-goutte démarre sous le seuil que vous choisissez.</p>
+      <div class="p-demo" data-demo="racines"><noscript>La démonstration a besoin de JavaScript.</noscript></div>
+      <p class="p-note">Simulation : les valeurs sont calculées, pas mesurées.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="fonctionnement">
+    <div class="p-centre">
+      <h2 id="fonctionnement">Comment ça marcherait</h2>
+      <p class="p-intro">Chaque capteur dort presque tout le temps. Il se réveille, mesure, envoie un message de quelques octets et se rendort. C'est ce qui lui permet de tenir des mois sur une pile.</p>
+      <ol class="p-etapes">
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><circle cx="12" cy="18" r="3"/><path d="M8 6h2M8 10h2"/></svg><b>1</b></span><h3>Mesurer</h3><p>Toutes les 15 minutes, la sonde mesure l'humidité du sol à hauteur des racines, et la température.</p></li>
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg><b>2</b></span><h3>Envoyer</h3><p>Le relevé part par radio longue portée (LoRa) jusqu'à une passerelle, même à travers les rangs de plantes.</p></li>
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a3 3 0 0 0-5.6 1.5A3 3 0 0 0 4 10a3 3 0 0 0 1 5 3 3 0 0 0 4 4 3 3 0 0 0 3-1V4zM12 4a3 3 0 0 1 5.6 1.5A3 3 0 0 1 20 10a3 3 0 0 1-1 5 3 3 0 0 1-4 4 3 3 0 0 1-3-1"/></svg><b>3</b></span><h3>Décider</h3><p>Le serveur regarde le niveau et la tendance : si le sol passe sous le seuil, il programme un arrosage.</p></li>
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><b>4</b></span><h3>Arroser</h3><p>La vanne de la zone concernée s'ouvre le temps nécessaire, et seulement elle.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="p-maquettes" aria-labelledby="maquettes">
+    <div class="p-centre">
+      <h2 id="maquettes">Les écrans imaginés</h2>
+      <p class="p-intro">Une application claire, aux couleurs de la serre, qui montre d'abord la situation générale avant le détail.</p>
+      <div class="p-galerie">
+        <figure class="p-maquette"><div class="telephone"><div class="ui ui--racines">
+      <div class="ui-haut"><span>06:12</span><span>Serre nord</span></div>
+      <div class="ui-rangee"><p class="ui-titre">Ce matin</p><span style="font:700 1.4rem/1 var(--signal);color:#c47f00">22,4 °C</span></div>
+      <svg viewBox="0 0 240 150"><g transform="translate(0 0)"><rect width="70" height="60" rx="10" fill="#43a047" opacity="0.75"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">A1</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">62 %</text></g><g transform="translate(80 0)"><rect width="70" height="60" rx="10" fill="#43a047" opacity="0.75"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">A2</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">58 %</text></g><g transform="translate(160 0)"><rect width="70" height="60" rx="10" fill="#43a047" opacity="0.75"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">A3</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">66 %</text></g><g transform="translate(0 72)"><rect width="70" height="60" rx="10" fill="#9ccc65" opacity="0.75"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">B1</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">49 %</text></g><g transform="translate(80 72)"><rect width="70" height="60" rx="10" fill="#9ccc65" opacity="0.75"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">B2</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">52 %</text></g><g transform="translate(160 72)"><rect width="70" height="60" rx="10" fill="#e5a019" opacity="0.9"/><text x="35" y="26" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">B3</text><text x="35" y="45" fill="#fff" font-size="12" text-anchor="middle">28 %</text></g><rect x="160" y="72" width="70" height="60" rx="10" fill="none" stroke="#c47f00" stroke-width="3" class="anim-clign"/></svg>
+      <div class="ui-carte" style="border-color:#f0c27a;background:#fff8ea"><p style="font-weight:700;color:#9a6200">La zone B3 a soif</p><p class="ui-petit" style="opacity:.85">Arrosage prévu à 06:30 pendant 8 minutes.</p></div>
+      <div class="ui-rangee ui-petit"><span>● Bien</span><span style="color:#7a9a3a">● Correct</span><span style="color:#c47f00">● Sec</span></div>
+    </div></div><figcaption><b>La serre</b><span>Chaque zone a sa couleur : on voit tout de suite celle qui a soif.</span></figcaption></figure>
+        <figure class="p-maquette"><div class="telephone"><div class="ui ui--racines">
+      <div class="ui-haut"><span>06:13</span><span>Zone B3</span></div>
+      <p class="ui-titre">Humidité sur 7 jours</p>
+      <div class="ui-carte"><svg viewBox="0 0 220 150">
+        <line x1="10" y1="100" x2="215" y2="100" stroke="#c47f00" stroke-dasharray="5 5"/><text x="214" y="94" fill="#c47f00" font-size="10" text-anchor="end">seuil 35 %</text>
+        <path d="M10 40 L35 60 L55 82 L60 38 L90 62 L115 90 L120 40 L150 70 L175 95 L200 112" fill="none" stroke="#43a047" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M10 40 L35 60 L55 82 L60 38 L90 62 L115 90 L120 40 L150 70 L175 95 L200 112 V140 H10Z" fill="#43a047" opacity=".12"/>
+        <path d="M58 18 q-5 8 0 11 q5 -3 0 -11Z" fill="#3d8fd9"/><path d="M118 18 q-5 8 0 11 q5 -3 0 -11Z" fill="#3d8fd9"/>
+        <circle cx="200" cy="112" r="5" fill="#c47f00"/>
+        <text x="14" y="146" fill="#6b7d6b" font-size="10">L</text><text x="45" y="146" fill="#6b7d6b" font-size="10">M</text><text x="76" y="146" fill="#6b7d6b" font-size="10">M</text><text x="107" y="146" fill="#6b7d6b" font-size="10">J</text><text x="138" y="146" fill="#6b7d6b" font-size="10">V</text><text x="169" y="146" fill="#6b7d6b" font-size="10">S</text><text x="200" y="146" fill="#6b7d6b" font-size="10">D</text>
+      </svg></div>
+      <div class="ui-carte"><p style="font-weight:700">Le sol sèche plus vite depuis jeudi</p><p class="ui-petit" style="opacity:.85">Il fait plus chaud. Racines propose d'arroser un peu plus tôt.</p></div>
+    </div></div><figcaption><b>La tendance</b><span>Une courbe, un seuil, et les arrosages. La tendance compte plus qu'un chiffre.</span></figcaption></figure>
+        <figure class="p-maquette"><div class="telephone"><div class="ui ui--racines">
+      <div class="ui-haut"><span>06:14</span><span>Capteur B3</span></div>
+      <div style="display:grid;place-items:center;padding:.4rem 0"><svg viewBox="0 0 120 120" style="width:9rem"><circle cx="60" cy="60" r="48" fill="none" stroke="#e2eadf" stroke-width="12"/><circle cx="60" cy="60" r="48" fill="none" stroke="#43a047" stroke-width="12" stroke-linecap="round" stroke-dasharray="262 302" transform="rotate(-90 60 60)"/><text x="60" y="62" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2a1e">87 %</text><text x="60" y="80" text-anchor="middle" font-size="10" fill="#6b7d6b">pile</text></svg></div>
+      <ul class="ui-liste">
+        <li><span style="flex:1">Autonomie estimée</span><b>9 mois</b></li>
+        <li><span style="flex:1">Signal radio</span><b style="color:#43a047">▂▄▆█ Bon</b></li>
+        <li><span style="flex:1">Dernier relevé</span><b>il y a 4 min</b></li>
+      </ul>
+      <span class="ui-bouton" style="background:#43a047;color:#fff">Arroser maintenant</span>
+      <span class="ui-bouton" style="background:#fff;color:#1c2a1e;border:1px solid #cfdccb">Passer en mode manuel</span>
+    </div></div><figcaption><b>Le capteur</b><span>La pile, le signal, le dernier relevé. Et toujours la main pour arroser soi-même.</span></figcaption></figure>
+      </div>
+      <p class="p-note">Maquettes réalisées pour l'étude. Les noms, les chiffres et les données affichés sont inventés pour l'exemple.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="capot">
+    <div class="p-centre">
+      <h2 id="capot">Sous le capot</h2>
+      <p class="p-intro">Pas de Wi-Fi dans les rangs : les capteurs parlent par radio à une passerelle, et tout le reste tourne sur un petit serveur dans la serre.</p>
+      <figure class="p-schema"><svg viewBox="0 0 1100 330" role="img" aria-label="Schéma de fonctionnement">
+    <path d="M230 98 H290" fill="none" stroke="var(--c)" stroke-width="3" class="p-flux"/>
+    <text x="260" y="34" fill="var(--texte-doux)" font-size="13" text-anchor="middle">radio LoRa</text>
+    <path d="M520 98 H580" fill="none" stroke="var(--c)" stroke-width="3" class="p-flux"/>
+    <text x="550" y="34" fill="var(--texte-doux)" font-size="13" text-anchor="middle">relevés</text>
+    <path d="M810 98 H870" fill="none" stroke="var(--c)" stroke-width="3" class="p-flux"/>
+    <text x="840" y="34" fill="var(--texte-doux)" font-size="13" text-anchor="middle">tendances</text>
+    <path d="M695 146 V216" fill="none" stroke="var(--c)" stroke-width="3" class="p-flux"/>
+    <text x="710" y="186" fill="var(--texte-doux)" font-size="13" text-anchor="start">ouvrir B3, 8 min</text>
+    <g transform="translate(0 50)">
+      <rect width="230" height="96" rx="18" fill="var(--fond-2)" stroke="var(--bord)" stroke-width="2"/>
+      <g transform="translate(18 32)" style="color: var(--c)"><svg width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><circle cx="12" cy="18" r="3"/><path d="M8 6h2M8 10h2"/></g></svg></g>
+      <text x="62" y="44" fill="var(--titre)" font-size="17" font-weight="700">Capteurs</text>
+      <text x="62" y="66" fill="var(--texte-doux)" font-size="12.5">ESP32 + sonde, sur pile</text>
+    </g>
+    <g transform="translate(290 50)">
+      <rect width="230" height="96" rx="18" fill="var(--fond-2)" stroke="var(--bord)" stroke-width="2"/>
+      <g transform="translate(18 32)" style="color: var(--c)"><svg width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></g></svg></g>
+      <text x="62" y="44" fill="var(--titre)" font-size="17" font-weight="700">Passerelle</text>
+      <text x="62" y="66" fill="var(--texte-doux)" font-size="12.5">reçoit la radio LoRa</text>
+    </g>
+    <g transform="translate(580 50)">
+      <rect width="230" height="96" rx="18" fill="var(--fond-2)" stroke="var(--c)" stroke-width="3"/>
+      <g transform="translate(18 32)" style="color: var(--c)"><svg width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a3 3 0 0 0-5.6 1.5A3 3 0 0 0 4 10a3 3 0 0 0 1 5 3 3 0 0 0 4 4 3 3 0 0 0 3-1V4zM12 4a3 3 0 0 1 5.6 1.5A3 3 0 0 1 20 10a3 3 0 0 1-1 5 3 3 0 0 1-4 4 3 3 0 0 1-3-1"/></g></svg></g>
+      <text x="62" y="44" fill="var(--titre)" font-size="17" font-weight="700">Serveur local</text>
+      <text x="62" y="66" fill="var(--texte-doux)" font-size="12.5">relevés et décisions</text>
+    </g>
+    <g transform="translate(870 50)">
+      <rect width="230" height="96" rx="18" fill="var(--fond-2)" stroke="var(--bord)" stroke-width="2"/>
+      <g transform="translate(18 32)" style="color: var(--c)"><svg width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></g></svg></g>
+      <text x="62" y="44" fill="var(--titre)" font-size="17" font-weight="700">Application</text>
+      <text x="62" y="66" fill="var(--texte-doux)" font-size="12.5">téléphone du serriste</text>
+    </g>
+    <g transform="translate(580 216)">
+      <rect width="230" height="96" rx="18" fill="var(--fond-2)" stroke="var(--bord)" stroke-width="2"/>
+      <g transform="translate(18 32)" style="color: var(--c)"><svg width="32" height="32" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></g></svg></g>
+      <text x="62" y="44" fill="var(--titre)" font-size="17" font-weight="700">Vannes d'arrosage</text>
+      <text x="62" y="66" fill="var(--texte-doux)" font-size="12.5">une par zone</text>
+    </g></svg></figure>
+      <div class="p-legende">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M5 10h6v4H5z"/></svg><h3>Dormir pour durer</h3><p>Un capteur qui dort 99 % du temps peut tenir des mois sur une pile. La fréquence des mesures est un compromis entre précision et autonomie.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg><h3>La radio longue portée</h3><p>LoRa porte loin avec très peu d'énergie, au prix d'un débit minuscule : parfait pour quelques chiffres toutes les 15 minutes.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg><h3>Le serveur sur place</h3><p>Les décisions d'arrosage ne dépendent pas d'Internet : si la connexion tombe, la serre continue d'être arrosée.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="p-chapitre" aria-label="Mon travail sur Racines">
+    <div class="p-centre">
+      <span class="p-moi" aria-hidden="true">MJ</span>
+      <div><small>Mon travail sur Racines</small><p>Ici, tout se joue sur la radio et sur l'énergie : deux sujets au cœur des télécoms, appliqués à un problème très concret.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="role">
+    <div class="p-centre">
+      <h2 id="role">Mon rôle</h2>
+      <p class="p-intro">J'ai dimensionné la chaîne complète : le capteur, le cycle d'énergie, la liaison radio, le format des messages et la règle d'arrosage.</p>
+      <ol class="p-demarche">
+        <li><span class="p-demarche-station"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><circle cx="12" cy="18" r="3"/><path d="M8 6h2M8 10h2"/></svg></span><div><small>Étape 1</small><h3>Choisir le capteur</h3><p>Sonde capacitive plutôt que résistive, qui s'oxyde dans un sol humide. Lue par le convertisseur analogique-numérique de l'ESP32, calibrée entre sol sec et sol saturé.</p></div></li>
+        <li><span class="p-demarche-station"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M5 10h6v4H5z"/></svg></span><div><small>Étape 2</small><h3>Faire le bilan d'énergie</h3><p>Cycle de 15 minutes : réveil, mesure en quelques dizaines de millisecondes, émission, puis sommeil profond autour de 10 µA. C'est le sommeil qui fait tenir la pile des mois.</p></div></li>
+        <li><span class="p-demarche-station"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span><div><small>Étape 3</small><h3>Régler la radio</h3><p>LoRa en 868 MHz. Un facteur d'étalement plus élevé porte plus loin mais allonge le temps d'émission et la consommation, sous un rapport cyclique limité à 1 % en Europe.</p></div></li>
+        <li><span class="p-demarche-station"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6v18h12V7l-4-4z"/><path d="M14 3v4h4"/></svg></span><div><small>Étape 4</small><h3>Compacter le message</h3><p>Quelques octets seulement (humidité, température, tension de pile, compteur), loin des 51 octets autorisés aux débits LoRa les plus lents.</p></div></li>
+        <li><span class="p-demarche-station"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><div><small>Étape 5</small><h3>Piloter l'arrosage</h3><p>Seuil avec hystérésis côté serveur : l'électrovanne s'ouvre sous le seuil et ne se referme qu'au-dessus d'une marge, ce qui évite les cycles courts qui l'usent.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="p-competences-section" aria-labelledby="competences">
+    <div class="p-centre">
+      <h2 id="competences">Les compétences que j'y ai mises</h2>
+      <div class="p-competences">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2h12v2"/></svg><h3>Réseaux et télécoms</h3><ul class="p-outils"><li>LoRa 868 MHz</li><li>Facteur d'étalement</li><li>Rapport cyclique</li><li>Bilan de liaison</li><li>Basse consommation</li></ul></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><h3>Développement</h3><ul class="p-outils"><li>ESP32 (ADC, sommeil profond)</li><li>JavaScript</li><li>SVG</li><li>Simulation</li></ul></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><h3>Conception</h3><ul class="p-outils"><li>Seuils et hystérésis</li><li>Tendances plutôt que chiffres</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="choix">
+    <div class="p-centre">
+      <h2 id="choix">Les décisions que j'ai prises</h2>
+      <p class="p-intro">Chaque décision répond à une question simple : qu'est-ce qui rend l'outil plus facile pour la personne qui s'en sert ?</p>
+      <div class="p-choix">
+        <article class="p-decision"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M5 10h6v4H5z"/></svg><h3>La pile avant tout</h3><p>Chaque milliseconde éveillée compte : mesure rapide, message court, sommeil profond.</p><small><b>Écarté :</b> un envoi des mesures en continu.</small></article>
+        <article class="p-decision"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg><h3>LoRa plutôt que Wi-Fi</h3><p>Le Wi-Fi porte mal dans une serre et vide une pile en quelques jours.</p><small><b>Écarté :</b> le Wi-Fi, plus simple à programmer.</small></article>
+        <article class="p-decision"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg><h3>Des tendances, pas des chiffres</h3><p>« Le sol sèche plus vite depuis jeudi » aide à décider ; « 31,7 % » non.</p><small><b>Écarté :</b> un tableau de relevés bruts.</small></article>
+        <article class="p-decision"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V5a2 2 0 0 1 4 0v5M11 10V4a2 2 0 0 1 4 0v6M15 10V6a2 2 0 0 1 4 0v8a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.5L2.5 13a2 2 0 0 1 3.5-2L7 12"/></svg><h3>La main reste au serriste</h3><p>Un mode manuel et un bouton « arroser maintenant » sont toujours là : l'automatisme ne doit jamais bloquer.</p><small><b>Écarté :</b> un arrosage entièrement automatique, sans reprise en main.</small></article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bilan">
+    <div class="p-centre">
+      <h2 id="bilan">Ce que j'en retiens</h2>
+      <div class="mt-appris p-retenu">
+        <div><h3>Ce que j'ai appris</h3><ul class="p-acquis"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Mesurer la consommation d'un objet connecté et la réduire.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Les compromis de la radio longue portée : portée, débit, énergie.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span>Présenter des données pour qu'elles aident à décider.</span></li></ul></div>
+        <div class="p-dit"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><h3>Ce que ça montre de moi</h3><p>Je raisonne en contraintes réelles (portée, énergie, débit) et je fais des compromis assumés plutôt que des promesses.</p></div>
+      </div>
+      <h3 class="p-sous-titre">Prochaines stations</h3>
+      <ol class="p-etapes mt-avenir">
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span><h3>La portée réelle</h3><p>Tester la radio dans une serre pleine de plantes.</p></li>
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><circle cx="12" cy="18" r="3"/><path d="M8 6h2M8 10h2"/></svg></span><h3>Comparer les sondes</h3><p>Suivre plusieurs capteurs d'humidité dans le temps.</p></li>
+        <li class="p-etape"><span class="p-etape-icone"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg></span><h3>La météo</h3><p>Ajouter la prévision locale pour anticiper.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-label="Autres projets">
+    <div class="p-centre p-suite">
+      <a href="https://mohjir25.github.io/sentinelle/" style="--l: var(--rouge)"><span>Étude précédente</span><b><i class="ligne-num">2</i>Sentinelle</b></a>
+      <a href="https://mohjir25.github.io/scelle/" style="--l: var(--ambre)"><span>Étude suivante</span><b>Scellé<i class="ligne-num">4</i></b></a>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <span>Racines, étude de concept de Mohamed Jirari, 2026</span>
+  <a href="https://github.com/mohjir25/racines">Code source sur GitHub</a>
+</footer>
+<script src="assets/effets.js"></script>
+<script src="assets/gadgets.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>
